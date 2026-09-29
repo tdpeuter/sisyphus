@@ -51,7 +51,7 @@ in {
         modesetting.enable = true;
         nvidiaSettings = cfg.gui-settings;
         powerManagement = {
-          enable = do-offloading;
+          enable = true; # do-offloading
           finegrained = do-offloading;
         };
 
