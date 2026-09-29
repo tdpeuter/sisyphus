@@ -196,6 +196,16 @@
         "tooltip": true
     },
 
+    "group/badges": {
+        "orientation": "inherit",
+        "modules": [
+            "keyboard-state#numlock",
+            "keyboard-state#capslock",
+            "systemd-failed-units",
+            "privacy"
+        ]
+    },
+
     "group/control-center": {
         "orientation": "inherit",
         "modules": [
@@ -447,6 +457,11 @@
             "default": "",
             "urgent": "\uf071 " /*   */
         }
+    },
+
+    "systemd-failed-units": {
+        "hide-on-ok": true,
+        "format": "\uf071 {nr_failed}", /*   */
     },
 
     "tray": {

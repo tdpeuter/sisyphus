@@ -99,6 +99,12 @@ window#waybar {
     background-color: @warning;
 }
 
+#systemd-failed-units.ok {
+    padding: 0;
+    margin: 0;
+    opacity: 0;
+}
+
 #temperature.critical {
     background-color: @warning;
 }

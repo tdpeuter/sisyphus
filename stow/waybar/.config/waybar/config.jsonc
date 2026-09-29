@@ -45,9 +45,7 @@
             "mpris"
         ],
         "modules-right": [
-            "keyboard-state#numlock",
-            "keyboard-state#capslock",
-            "privacy",
+            "group/badges",
             "tray",
             "group/control-center",
             "group/display",
