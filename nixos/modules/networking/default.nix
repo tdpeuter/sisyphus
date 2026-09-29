@@ -1,7 +1,7 @@
 {
   imports = [
     ./networkmanager
-    ./openconnect-sso
+    ./openconnect
     ./openvpn
     ./tailscale
   ];

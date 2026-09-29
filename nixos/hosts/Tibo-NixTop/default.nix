@@ -25,7 +25,7 @@
 
     networking = {
       networkmanager.enable = true;
-      #openconnect-sso.enable = true;
+      openconnect.enable = true;
       openvpn.enable = true;
       tailscale.enable = true;
     };

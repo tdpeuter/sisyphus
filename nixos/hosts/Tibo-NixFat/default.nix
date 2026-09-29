@@ -22,7 +22,7 @@
 
     networking = {
       networkmanager.enable = true;
-      openconnect-sso.enable = true;
+      openconnect.enable = true;
       tailscale.enable = true;
     };
 
