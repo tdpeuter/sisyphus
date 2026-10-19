@@ -438,13 +438,14 @@
 
     "sway/window": {
         "format": "{title}",
+        "min-length": 20,
         "max-length": 20,
+        "align": 0,
         "tooltip": true,
-        "all-outputs": true,
+        "all-outputs": false,
         "icon": false,
         "icon-size": 18,
         "rewrite": {
-            ".* - (.*)": "$1",
             ".* — (.*)": "$1"
         }
     },
