@@ -5,9 +5,10 @@ input type:keyboard {
 }
 
 # Disable numblock on laptop by default
-input "1:1:AT_Translated_Set_2_keyboard" {
-    xkb_numlock disable
-}
+input "1:1:AT_Translated_Set_2_keyboard" xkb_numlock disable
+# Other relatively-small-form-factor keyboards
+input "16700:12316:Dell_Computer_Corp_Dell_Universal_Receiver" xkb_numlock disable
+input "16700:9483:Dell_Keybd_KB7120W_Keyboard" xkb_numlock disable
 
 input type:touchpad {
     natural_scroll   enabled
