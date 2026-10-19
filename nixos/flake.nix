@@ -30,7 +30,7 @@
       unfreePackages = pkg: builtins.elem (nixpkgs.lib.getName pkg) [
         "corefonts"
         "nvidia-settings" "nvidia-x11" "nvidia-persistenced" "nvidia-kernel-modules"
-        "Oracle_VirtualBox_Extension_Pack"
+        "Oracle_VirtualBox_Extension_Pack" "virtualbox-extpack"
         "spotify"
         "steam" "steam-unwrapped" "steam-run"
         "vista-fonts"

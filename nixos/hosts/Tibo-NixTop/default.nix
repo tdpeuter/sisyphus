@@ -127,8 +127,6 @@
     libinput.enable = true;
   };
 
-  virtualisation.vmware.host.enable = true;
-
   networking.hostName = "Tibo-NixTop"; # Define your hostname.
 
   # Set your time zone.
