@@ -29,7 +29,7 @@ client.urgent           #ff0000 #ff0000 #ff0000 #ff0000 #ff0000
 
 # Configure GTK
 exec gsettings set org.gnome.desktop.interface icon-theme 'IcoSystem'
-exec gsettings set org.gnome.desktop.interface cursor-theme 'phinger-cursor'
+exec gsettings set org.gnome.desktop.interface cursor-theme 'phinger-cursors-light'
 exec gsettings set org.gnome.desktop.interface gtk-theme 'Nordic'
 
-seat seat0 xcursor_theme phinger-cursors 24
+seat seat0 xcursor_theme phinger-cursors-light 24

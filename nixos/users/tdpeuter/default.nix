@@ -102,10 +102,6 @@ in {
         homeDirectory = "/home/${user}";
         inherit (config.system) stateVersion;
 
-        # packages = (with pkgs; [
-        # ]) ++ (with pkgs-unstable; [
-        # ]);
-
         pointerCursor = {
           inherit (cursor) package name size;
           gtk.enable = true;
