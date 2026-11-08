@@ -19,7 +19,7 @@ while getopts ":g" option; do
                                 tooltip='Turn on nightlight'
                                 class='none'
                         fi
-printf '{"alt": "%s", "tooltip": "%s", "class": "%s" }' \
+                        printf '{"alt": "%s", "tooltip": "%s", "class": "%s" }' \
                                 "${state}" "${tooltip}" "${class}"
                         exit 0
                         ;;

@@ -144,6 +144,19 @@
         "on-click": "systemctl poweroff -i"
     },
 
+    "custom/toggle-idle": {
+        "exec": "bash ${SCRIPT_DIR}/toggle-idle.sh -g",
+        "interval": 60,
+        "return-type": "json",
+        "on-click": "bash ${SCRIPT_DIR}/toggle-idle.sh",
+        "format": "{icon} ",
+        "format-icons": {
+            "active": "\uf7b6",  /*   */
+            "inactive": "\uf070" /*   */
+        },
+        "tooltip": true
+    },
+
     "custom/toggle-light-dark": {
         "exec": "bash ${SCRIPT_DIR}/toggle-light-dark.sh -g",
         "interval": 60,
@@ -191,7 +204,7 @@
         "format": "{icon}",
         "format-icons": {
             "disconnected": "\ue50b",
-            "connected": "\ue509",
+            "connected": "\ue509"
         },
         "tooltip": true
     },
@@ -229,7 +242,7 @@
             /* Preview */
             "custom/display",
             /* Most-left */
-            "idle_inhibitor",
+            "custom/toggle-idle",
             "custom/toggle-nightlight",
             "custom/toggle-light-dark",
             "backlight"
