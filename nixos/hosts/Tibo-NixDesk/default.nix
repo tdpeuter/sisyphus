@@ -6,7 +6,7 @@
   ];
 
   sisyphus = {
-    desktop.hyprland.enable = true;
+    desktop.sway.enable = true;
 
     hardware = {
       nvidia = {

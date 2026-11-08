@@ -35,9 +35,9 @@ in {
       shell = pkgs.zsh;
 
       packages = (with pkgs; [
-        #bitwarden-desktop
-        brave                 # Internet browser
+        bitwarden-desktop
         chafa                 # Terminal image viewer
+        chromium              # Internet browser
         cmdtime               # Zsh plugin
         duf                   # Df alternative
         feishin               # Jellyfin music client
@@ -46,7 +46,6 @@ in {
         gh                    # GitHub CLI tool
         glow                  # Terminal Markdown renderer
         icosystem             # Personal icon theme
-        #jellyfin-media-player
         libreoffice-fresh     # Office tools
         librewolf             # Internet browser
         #logseq                # Note taking
