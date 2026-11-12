@@ -13,13 +13,13 @@ while getopts ":g" option; do
     case "${option}" in
         g)
             if [[ -z "${inhibitorPID}" ]]; then
-                state='active'
-                action='Disable'
-                class='activated'
-            else
                 state='inactive'
                 tooltip='Enable'
                 class='none'
+            else
+                state='active'
+                action='Disable'
+                class='activated'
             fi
             printf '{"alt": "%s", "tooltip": "%s", "class": "%s" }' \
                 "${state}" "${tooltip} ${TOOLNAME}" "${class}"

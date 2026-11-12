@@ -67,11 +67,12 @@ mode $mode_system bindsym {
     Return              mode $default
 }
 
-set $mode_preferences "Toggle (d)ark mode, (s)unset, (n)otification"
+set $mode_preferences "Toggle (d)ark mode, (i)dle, (n)otifications, (s)unset"
 bindsym $alt+end    mode $mode_preferences
 bindsym $alt+KP_End mode $mode_preferences
 mode $mode_preferences bindsym {
     d           exec "${SCRIPT_DIR}/toggle-light-dark.sh",    mode $default
+    i           exec "${SCRIPT_DIR}/toggle-idle.sh",          mode $default
     n           exec "${SCRIPT_DIR}/toggle-notifications.sh", mode $default
     s           exec "${SCRIPT_DIR}/toggle-nightlight.sh",    mode $default
 
