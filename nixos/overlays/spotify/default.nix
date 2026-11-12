@@ -1,15 +1,15 @@
 final: prev: {
   spotify-adblock = final.rustPlatform.buildRustPackage rec {
     name = "spotify-adblock";
-    version = "v1.0.3";
+    version = "v1.1.1";
     src = final.fetchFromGitHub {
       owner = "abba23";
       repo = "spotify-adblock";
-      rev = "5a3281d";
-      sha256 = "sha256-UzpHAHpQx2MlmBNKm2turjeVmgp5zXKWm3nZbEo0mYE=";
+      rev = "403b3491cc89d0207c2aa5c349991ba420d97cd1";
+      sha256 = "sha256-R1xM/a+EzFd3I94EVCphbW+M114x6CtIeCOi9Fd9tpc=";
     };
 
-    cargoHash = "sha256-oGpe+kBf6kBboyx/YfbQBt1vvjtXd1n2pOH6FNcbF8M=";
+    cargoHash = "sha256-gxGetdqaoJa/ZF1VnW6UXJyJfLBGZxZnyKpT/Qk/8Og=";
 
     buildInputs = with final; [
       cargo
