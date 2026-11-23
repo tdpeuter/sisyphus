@@ -44,6 +44,7 @@ in {
         foot
         fzf
         gh                    # GitHub CLI tool
+        git-filter-repo
         glow                  # Terminal Markdown renderer
         icosystem             # Personal icon theme
         libreoffice-fresh     # Office tools
