@@ -3,12 +3,12 @@
 let
   cfg = config.sisyphus.networking.openconnect;
 
-  ugentVpn = pkgs.writeShellApplication {
-    name = "ugent-vpn";
+  vpnHelper = pkgs.writeShellApplication {
+    name = "vpn-helper";
     runtimeInputs = with pkgs; [
       openconnect
     ];
-    text = builtins.readFile ./ugent-vpn.sh;
+    text = builtins.readFile ./vpn-helper.sh;
   };
 in {
   options.sisyphus.networking.openconnect.enable = lib.mkEnableOption "OpenConnect";
@@ -16,7 +16,7 @@ in {
   config = lib.mkIf cfg.enable {
     environment.systemPackages = with pkgs; [
       openconnect
-      ugentVpn
+      vpnHelper
     ];
   };
 }
