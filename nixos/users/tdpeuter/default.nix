@@ -60,7 +60,6 @@ in {
         vifm                  # File manager
         zathura               # PDF viewer
         zellij                # Tmux + screen alternative
-        zotero
         zsh
         zsh-autosuggestions
         zsh-syntax-highlighting
@@ -74,6 +73,7 @@ in {
         # TODO Move to devshells
         # ruff pylint # Python
       ]) ++ (with pkgs-unstable; [
+        zotero
       ]);
     };
 

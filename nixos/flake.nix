@@ -27,7 +27,7 @@
     let
       system = utils.lib.system.x86_64-linux;
 
-      unfreePackages = pkg: builtins.elem (nixpkgs.lib.getName pkg) [
+      allowUnfreePredicate = pkg: builtins.elem (nixpkgs.lib.getName pkg) [
         "corefonts"
         "nvidia-settings" "nvidia-x11" "nvidia-persistenced" "nvidia-kernel-modules"
         "Oracle_VirtualBox_Extension_Pack" "virtualbox-extpack"
@@ -37,12 +37,18 @@
         "intel-ocl"
         "libfprint-2-tod1-broadcom"
         "vmware-workstation"
+        "firefox-esr-140-bin-unwrapped" # Zotero
+      ];
+      permittedInsecurePackages = [
+        "firefox-esr-140-bin-unwrapped-140.17.0esr" # Zotero
       ];
     in
     utils.lib.mkFlake {
       inherit self inputs;
 
-      channelsConfig.allowUnfreePredicate = unfreePackages;
+      channelsConfig = {
+        inherit allowUnfreePredicate permittedInsecurePackages;
+      };
 
       sharedOverlays = [
         (import ./overlays/cmdtime)
@@ -57,7 +63,9 @@
         specialArgs = {
           pkgs-unstable = import nixpkgs-unstable {
             inherit system;
-            config.allowUnfreePredicate = unfreePackages;
+            config = {
+              inherit allowUnfreePredicate permittedInsecurePackages;
+            };
           };
         };
 
