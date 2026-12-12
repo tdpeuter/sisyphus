@@ -34,7 +34,7 @@ in {
       initialPassword = "ChangeMe";
       shell = pkgs.zsh;
 
-      packages = (with pkgs; [
+      packages = with pkgs; [
         bitwarden-desktop
         chafa                 # Terminal image viewer
         chromium              # Internet browser
@@ -47,8 +47,6 @@ in {
         git-filter-repo
         glow                  # Terminal Markdown renderer
         icosystem             # Personal icon theme
-        libreoffice-fresh     # Office tools
-        librewolf             # Internet browser
         #logseq                # Note taking
         mpv                   # Media player
         nextcloud-client
@@ -60,9 +58,17 @@ in {
         vifm                  # File manager
         zathura               # PDF viewer
         zellij                # Tmux + screen alternative
+        zotero
         zsh
         zsh-autosuggestions
         zsh-syntax-highlighting
+
+        libreoffice-stable    # Office tools
+        hunspell
+        hunspellDicts.en_GB-large
+        hunspellDicts.nl_NL
+        hyphenDicts.en_GB
+        hyphenDicts.nl_BE
 
         # SMB
         cifs-utils
@@ -72,9 +78,7 @@ in {
         statix      # Nix
         # TODO Move to devshells
         # ruff pylint # Python
-      ]) ++ (with pkgs-unstable; [
-        zotero
-      ]);
+      ];
     };
 
     fonts.packages = with pkgs; [
@@ -103,6 +107,7 @@ in {
         inherit (config.system) stateVersion;
 
         pointerCursor = {
+          enable = true;
           inherit (cursor) package name size;
           gtk.enable = true;
         };
