@@ -7,6 +7,8 @@ in {
 
   config = lib.mkIf cfg.enable {
     environment.systemPackages = with pkgs; [
+      waybar
+
       libnotify
       playerctl
       jq
@@ -17,7 +19,8 @@ in {
       font-awesome_6
     ];
 
-    programs.waybar.enable = true;
+    # I don't want to start the systemd service.
+    #programs.waybar.enable = true;
 
     services.atd.enable = true; # Command scheduler
   };
