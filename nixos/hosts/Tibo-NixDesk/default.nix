@@ -38,7 +38,14 @@
     };
 
     services = {
-      pipewire.enable = true;
+      pipewire = {
+        enable = true;
+        crossover21 = {
+          enable = true;
+          crossoverFreq = 80.0;
+          targetSink = "alsa_output.pci-0000_00_1f.3.analog-surround-21";
+        };
+      };
       printing.enable = true;
       openrgb.enable = true;
     };
